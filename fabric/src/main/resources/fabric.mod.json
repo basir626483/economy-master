@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"economy_master","version":"0.1.0","name":"Economy Master","environment":"client",
+ "entrypoints":{"client":["economy_master.Client"]},
+ "depends":{"minecraft":"26.4","fabricloader":">=0.20.1","fabric-api":"*","java":">=25"}}
